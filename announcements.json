@@ -1,9 +1,10 @@
 {
-  "id": "announcement_flow_coming_soon",
+  "id": "announcement_v2_0_7",
   "enabled": true,
-  "title": "Introducing musicOS Flow 🌊",
-  "message": "Get ready for a revolutionary way to discover music in musicOS!\n\n✨ Flow Highlights:\n• 🔥 Best Part First: Skips slow intros and jumps straight to the chorus & viral hooks powered by YouTube heatmaps.\n• ⏱️ 30s Auto-Preview: Tracks refresh seamlessly every 30 seconds with a glowing real-time countdown progress bar.\n• 💎 Hard Glass Aesthetic: Tactile frosted glass action rail, specular rim light borders, and spinning vinyl disc.\n• 🔀 Infinite Horizon: 14+ genres and dynamic radio algorithms with non-repeating recommendations.\n• ⚡ Seamless Queue Promotion: Tap Play anytime to enjoy the full track uninterrupted.\n\n\"Flow is built so the best moments of music come straight to you without waiting.\"\n— Nexa ❤️",
-  "type": "feature",
-  "action_label": "Got It",
+  "title": "musicOS v2.0.7 — Flow zero-latency + iOS Liquid Glass",
+  "message": "musicOS v2.0.7 is out!\n\nWhat's changed:\n• Flow: zero-latency instant playback on scroll — music starts immediately as you scroll, no waiting; minimal buffering + stronger pre-fetching; catchiest-part (best-part) start.\n• Flow: smoother, richer iOS-style animation — spring physics + tactile press feedback.\n• Real Liquid Glass UI — backdrop blur, lens refraction + specular highlights; iOS-style motion across the app.\n• Version 2.0.7.\n\nUpdate available — install it from the update prompt.",
+  "type": "update",
+  "action_label": "Update",
+  "action_url": "https://github.com/subon7dev/musicos-app/releases/tag/v2.0.7",
   "dismissible": true
 }
