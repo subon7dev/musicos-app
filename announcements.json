@@ -1,10 +1,8 @@
 {
-  "id": "announcement_v2_0_7",
+  "id": "announcement_v2_0_7_settings_issue",
   "enabled": true,
-  "title": "musicOS v2.0.7 — Flow zero-latency + iOS Liquid Glass",
-  "message": "musicOS v2.0.7 is out!\n\nWhat's changed:\n• Flow: zero-latency instant playback on scroll — music starts immediately as you scroll, no waiting; minimal buffering + stronger pre-fetching; catchiest-part (best-part) start.\n• Flow: smoother, richer iOS-style animation — spring physics + tactile press feedback.\n• Real Liquid Glass UI — backdrop blur, lens refraction + specular highlights; iOS-style motion across the app.\n• Version 2.0.7.\n\nUpdate available — install it from the update prompt.",
-  "type": "update",
-  "action_label": "Update",
-  "action_url": "https://github.com/subon7dev/musicos-app/releases/tag/v2.0.7",
+  "title": "Important notice — Settings issue in v2.0.7",
+  "message": "Some users have reported that after updating to v2.0.7, tapping Settings causes the app to automatically go back.\n\nWe are aware of this issue and our team is already working on it. We will release a new update as soon as possible.\n\nThank you for your patience and support.",
+  "type": "warning",
   "dismissible": true
 }
