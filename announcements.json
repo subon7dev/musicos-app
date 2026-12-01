@@ -1,10 +1,10 @@
 {
-  "id": "announcement_v2_0_7_settings_fixed",
+  "id": "announcement_v2_0_8",
   "enabled": true,
-  "title": "Bug fixed — Settings crash resolved",
-  "message": "Good news! The Settings issue in v2.0.7 has been fixed.\n\n• Tapping Settings no longer closes or crashes the app.\n• The Liquid Glass switch in Settings now controls the whole glass system, and works only on Android 12 and above.\n• Same version (2.0.7), everything else stays the same.\n\nDownload the updated build and enjoy!",
+  "title": "musicOS v2.0.8 — Settings crash fixed",
+  "message": "musicOS v2.0.8 is out!\n\n• Fixed: tapping Settings no longer closes or crashes the app.\n• The Liquid Glass switch in Settings now controls the whole glass system, and it only runs on Android 12 and above.\n• Smoother on lower-end phones — frosted glass is picked automatically on low-RAM devices.\n• More reliable updates: incomplete downloads are caught, and the installer tells you if it can't open.\n• iOS-style spring motion on Settings cards.\n\nUpdate now and enjoy!",
   "type": "update",
   "action_label": "Update",
-  "action_url": "https://github.com/subon7dev/musicos-app/releases/tag/v2.0.7",
+  "action_url": "https://github.com/subon7dev/musicos-app/releases/tag/v2.0.8",
   "dismissible": true
 }
