@@ -1,10 +1,9 @@
 {
-  "id": "announcement_v2_0_8",
+  "id": "announcement_listen_together_fix_coming_soon",
   "enabled": true,
-  "title": "musicOS v2.0.8 — Settings crash fixed",
-  "message": "musicOS v2.0.8 is out!\n\n• Fixed: tapping Settings no longer closes or crashes the app.\n• The Liquid Glass switch in Settings now controls the whole glass system, and it only runs on Android 12 and above.\n• Smoother on lower-end phones — frosted glass is picked automatically on low-RAM devices.\n• More reliable updates: incomplete downloads are caught, and the installer tells you if it can't open.\n• iOS-style spring motion on Settings cards.\n\nUpdate now and enjoy!",
-  "type": "update",
-  "action_label": "Update",
-  "action_url": "https://github.com/subon7dev/musicos-app/releases/tag/v2.0.8",
-  "dismissible": true
+  "title": "Listen Together Fix — Update Coming Soon",
+  "message": "The Listen Together party server error (404 when creating or joining a party) has been fixed.\n\nWe've also included security and reliability improvements for party sessions. An app update will be rolling out soon.\n\nThank you for your patience and support!",
+  "type": "info",
+  "dismissible": true,
+  "max_app_version": 54
 }
