@@ -4,6 +4,5 @@
   "title": "Listen Together Fix — Update Coming Soon",
   "message": "The Listen Together party server error (404 when creating or joining a party) has been fixed.\n\nWe've also included security and reliability improvements for party sessions. An app update will be rolling out soon.\n\nThank you for your patience and support!",
   "type": "info",
-  "dismissible": true,
-  "max_app_version": 54
+  "dismissible": true
 }
