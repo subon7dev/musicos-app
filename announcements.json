@@ -1,8 +1,10 @@
 {
-  "id": "announcement_listen_together_fix_coming_soon",
+  "id": "announcement_v2_1_0",
   "enabled": true,
-  "title": "Listen Together Fix — Update Coming Soon",
-  "message": "The Listen Together party server error (404 when creating or joining a party) has been fixed.\n\nWe've also included security and reliability improvements for party sessions. An app update will be rolling out soon.\n\nThank you for your patience and support!",
-  "type": "info",
+  "title": "musicOS v2.1.0 is out!",
+  "message": "musicOS v2.1.0 is now available. Open musicOS and use its update prompt, or tap Update below to install the signed APK.",
+  "type": "update",
+  "action_label": "Update",
+  "action_url": "https://github.com/subon7dev/musicos-app/releases/tag/v2.1.0",
   "dismissible": true
 }
