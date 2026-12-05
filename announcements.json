@@ -1,10 +1,8 @@
 {
-  "id": "announcement_v2_1_0",
+  "id": "announcement_listen_together_404_fix",
   "enabled": true,
-  "title": "musicOS v2.1.0 is out!",
-  "message": "musicOS v2.1.0 is now available. Open musicOS and use its update prompt, or tap Update below to install the signed APK.",
-  "type": "update",
-  "action_label": "Update",
-  "action_url": "https://github.com/subon7dev/musicos-app/releases/tag/v2.1.0",
+  "title": "Listen Together Reliability Update",
+  "message": "The 404 error that could occur when creating or joining a Listen Together party has been fixed. This update also includes stability and reliability improvements to party sessions for a smoother shared listening experience. Thank you for your patience.",
+  "type": "info",
   "dismissible": true
 }
