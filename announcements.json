@@ -1,8 +1,8 @@
 {
-  "id": "announcement_listen_together_chat_coming_soon",
+  "id": "announcement_listen_together_chat_live_v2_2_0",
   "enabled": true,
-  "title": "Listen Together Chat — Coming Soon",
-  "message": "I'm adding a live chat system to Listen Together so you can chat with others during your listening party. The update will be released soon — stay tuned!",
+  "title": "Listen Together Chat Is Live!",
+  "message": "The live chat system is now available in Listen Together! Update to v2.2.0, join a party with your friends, and have fun chatting while listening to music together.",
   "type": "feature",
   "dismissible": true
 }
