@@ -1,8 +1,8 @@
 {
-  "id": "announcement_listen_together_404_fix",
+  "id": "announcement_listen_together_chat_coming_soon",
   "enabled": true,
-  "title": "Listen Together Reliability Update",
-  "message": "The 404 error that could occur when creating or joining a Listen Together party has been fixed. This update also includes stability and reliability improvements to party sessions for a smoother shared listening experience. Thank you for your patience.",
-  "type": "info",
+  "title": "Listen Together Chat — Coming Soon",
+  "message": "I'm adding a live chat system to Listen Together so you can chat with others during your listening party. The update will be released soon — stay tuned!",
+  "type": "feature",
   "dismissible": true
 }
