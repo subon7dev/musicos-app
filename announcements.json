@@ -1,8 +1,8 @@
 {
-  "id": "announcement_musicos_v2_2_1_ui_update",
+  "id": "announcement_musicos_v2_2_2_listen_together_fix",
   "enabled": true,
-  "title": "MusicOS v2.2.1 Is Here!",
-  "message": "Update to v2.2.1 for a refreshed Liquid Glass UI with Home Speed Dial, seamless Ambient Color Backgrounds, and smoother scrolling performance!",
+  "title": "MusicOS v2.2.2 Is Here!",
+  "message": "Listen Together is now fixed and works with no login required! Update to v2.2.2 to create or join parties anytime without signing in.",
   "type": "feature",
   "dismissible": true
 }
