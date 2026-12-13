@@ -1,8 +1,8 @@
 {
-  "id": "announcement_musicos_v2_2_2_listen_together_fix",
+  "id": "announcement_musicos_v2_3_0_ai_coming_soon",
   "enabled": true,
-  "title": "MusicOS v2.2.2 Is Here!",
-  "message": "Listen Together is now fixed and works with no login required! Update to v2.2.2 to create or join parties anytime without signing in.",
+  "title": "MusicOS v2.3.0 \u2014 Coming Soon",
+  "message": "MusicOS v2.3.0 is coming soon with brand-new AI features! Add your own Gemini API key to discover music and create custom playlists effortlessly.\n\nI'm actively working on this update \u2014 it will be out soon, stay tuned!",
   "type": "feature",
   "dismissible": true
 }
