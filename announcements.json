@@ -1,8 +1,8 @@
 {
-  "id": "announcement_musicos_v2_3_0_released",
+  "id": "announcement_attention_gemini_api_key_2026_12_14",
   "enabled": true,
-  "title": "MusicOS v2.3.0 — Now Available",
-  "message": "MusicOS v2.3.0 is out now! Explore the upgraded MusicOS AI assistant with voice input, smart curation modes, instant queue actions, and silky-smooth Liquid Glass performance.\n\nUpdate now from Settings or the update prompt!",
-  "type": "feature",
+  "title": "Attention",
+  "message": "Hey everyone, I hope you understand my concern. Google AI Studio API keys are freely available, and anyone can easily generate their own key. Sharing my personal API key with everyone could create potential issues for me, especially if someone makes excessive API requests, as I would be responsible for the usage and any limitations or charges that might arise.\n\nI kindly request you to understand my situation and avoid asking me to share my personal API key. I truly appreciate your cooperation and understanding. Thank you for respecting my decision!",
+  "type": "warning",
   "dismissible": true
 }
