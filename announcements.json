@@ -1,8 +1,8 @@
 {
-  "id": "announcement_musicos_v2_3_0_ai_coming_soon",
+  "id": "announcement_musicos_v2_3_0_released",
   "enabled": true,
-  "title": "MusicOS v2.3.0 \u2014 Coming Soon",
-  "message": "MusicOS v2.3.0 is coming soon with brand-new AI features! Add your own Gemini API key to discover music and create custom playlists effortlessly.\n\nI'm actively working on this update \u2014 it will be out soon, stay tuned!",
+  "title": "MusicOS v2.3.0 — Now Available",
+  "message": "MusicOS v2.3.0 is out now! Explore the upgraded MusicOS AI assistant with voice input, smart curation modes, instant queue actions, and silky-smooth Liquid Glass performance.\n\nUpdate now from Settings or the update prompt!",
   "type": "feature",
   "dismissible": true
 }
