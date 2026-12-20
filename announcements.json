@@ -1,8 +1,8 @@
 {
-  "id": "ann_1797765931041",
+  "id": "ann_1797766216753",
   "enabled": true,
-  "title": "MusicOS v2.3.2 — Smoother, Lighter \u0026 Private Feedback",
-  "message": "We've rolled out a fresh update focused on performance and your voice:\n\n• Private In-App Feedback: Share bugs, UI tweaks, or feature ideas directly from Settings → Send feedback. Everything stays private with the developer.\n• Lower RAM Usage: Optimized artwork memory caching, recycled blur buffers, and right-sized quick tile thumbnails for lighter memory usage on every device.\n• Smoother Home Screen: Reduced scroll recompositions and stopped unnecessary background blur redraws for fluid scrolling — with zero features removed.\n• Cleaner Codebase: Removed dead code for a leaner, faster app.\n\nUpdate to v2.3.2 and let us know how it feels!",
+  "title": "MusicOS v2.3.2 is Coming Soon!",
+  "message": "Private in-app feedback, lower RAM usage, and a smoother lag-free Home screen are currently in development. The update isn't live yet — stay tuned!",
   "type": "update",
   "dismissible": true
 }
