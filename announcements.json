@@ -1,8 +1,8 @@
 {
-  "id": "announcement_attention_gemini_api_key_2026_12_14",
+  "id": "ann_1797765931041",
   "enabled": true,
-  "title": "Attention",
-  "message": "Hey everyone, I hope you understand my concern. Google AI Studio API keys are freely available, and anyone can easily generate their own key. Sharing my personal API key with everyone could create potential issues for me, especially if someone makes excessive API requests, as I would be responsible for the usage and any limitations or charges that might arise.\n\nI kindly request you to understand my situation and avoid asking me to share my personal API key. I truly appreciate your cooperation and understanding. Thank you for respecting my decision!",
-  "type": "warning",
+  "title": "MusicOS v2.3.2 — Smoother, Lighter \u0026 Private Feedback",
+  "message": "We've rolled out a fresh update focused on performance and your voice:\n\n• Private In-App Feedback: Share bugs, UI tweaks, or feature ideas directly from Settings → Send feedback. Everything stays private with the developer.\n• Lower RAM Usage: Optimized artwork memory caching, recycled blur buffers, and right-sized quick tile thumbnails for lighter memory usage on every device.\n• Smoother Home Screen: Reduced scroll recompositions and stopped unnecessary background blur redraws for fluid scrolling — with zero features removed.\n• Cleaner Codebase: Removed dead code for a leaner, faster app.\n\nUpdate to v2.3.2 and let us know how it feels!",
+  "type": "update",
   "dismissible": true
 }
