@@ -1,8 +1,8 @@
 {
-  "id": "ann_1797767815000",
+  "id": "ann_1798297230691",
   "enabled": true,
-  "title": "MusicOS v2.3.2 is Out Now!",
-  "message": "Update now for private in-app feedback, lower RAM usage, and a smoother, lag-free Home screen!",
+  "title": "MusicOS v2.3.3 is Out Now!",
+  "message": "What's new:\n• Lock Screen Player — Full-screen player right over your lock screen while music plays, with cover art, controls, scrubber, and lyrics. Swipe up to unlock. Enable it in Settings → Lock Screen.\n• Minor improvements and bug fixes.\n\nUpdate now and enjoy!",
   "type": "update",
   "dismissible": true
 }
